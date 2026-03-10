@@ -10,13 +10,16 @@ function Navbar() {
             marginBottom: '20px',
             display: 'flex',
             gap: '20px',
+            flexWrap: 'wrap',
             borderRadius: '8px'
         }}>
-            <Link to="/" style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>🏠 Home</Link>
-            <Link to="/inventory" style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>📚 View Books</Link>
-            <Link to="/add" style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>➕ Add New Book</Link>
-            <Link to="/magazines" style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>📰 View Magazines</Link>
-            <Link to="/magazines/add" style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>➕ Add New Magazine</Link>
+            <Link to="/"              style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>🏠 Home</Link>
+            <Link to="/inventory"     style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>📚 Books</Link>
+            <Link to="/add"           style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>➕ Add Book</Link>
+            <Link to="/magazines"     style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>📰 Magazines</Link>
+            <Link to="/add-magazine"  style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>➕ Add Magazine</Link>
+            <Link to="/videogames"    style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>🎮 Video Games</Link>
+            <Link to="/add-videogame" style={{ color: 'white', textDecoration: 'none', fontWeight: 'bold' }}>➕ Add Game</Link>
         </nav>
     );
 }
